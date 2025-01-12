@@ -2,4 +2,4 @@
 .vscode
 build
 dependency-reduced-pom.xml
-src/main/java/szpunarlauture/output.json
+src/main/java/szpunarlauture/corpus
